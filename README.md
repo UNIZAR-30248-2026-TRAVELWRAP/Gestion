@@ -21,11 +21,11 @@ Repositorio para la gestión del proyecto, como el seguimiento de hitos y docume
 <!-- METRICAS:START -->
 ## Métricas del sprint
 
-_Actualizado automáticamente el 30/11/2026 09:43._
+_Actualizado automáticamente el 30/11/2026 09:45._
 
 ### S4 (20/11 - 03/12, en curso)
 
-Quedan **13.5 h** de 57 h estimadas · **46 / 79** puntos de historia hechos
+Quedan **13.5 h** de 57 h estimadas · **48 / 79** puntos de historia hechos
 
 ![Burndown S4](diagramas/burndown_S4.png)
 ![Burnup S4](diagramas/burnup_S4.png)
