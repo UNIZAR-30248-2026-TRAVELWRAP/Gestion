@@ -25,7 +25,7 @@ _Actualizado automáticamente el 02/12/2026 21:30._
 
 ### S4 (20/11 - 03/12, en curso)
 
-Quedan **4.5 h** de 57 h estimadas · **69 / 79** puntos de historia hechos
+Quedan **4 h** de 57 h estimadas · **69 / 79** puntos de historia hechos
 
 ![Burndown S4](diagramas/burndown_S4.png)
 ![Burnup S4](diagramas/burnup_S4.png)
