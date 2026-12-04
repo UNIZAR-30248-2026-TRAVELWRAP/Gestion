@@ -21,9 +21,9 @@ Repositorio para la gestión del proyecto, como el seguimiento de hitos y docume
 <!-- METRICAS:START -->
 ## Métricas del sprint
 
-_Actualizado automáticamente el 03/12/2026 22:51._
+_Actualizado automáticamente el 04/12/2026 12:19._
 
-### S4 (20/11 - 03/12, en curso)
+### S4 (20/11 - 03/12, terminado)
 
 Quedan **0 h** de 57 h estimadas · **79 / 79** puntos de historia hechos
 
