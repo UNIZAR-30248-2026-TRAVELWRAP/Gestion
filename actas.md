@@ -299,7 +299,7 @@ Situación en GitHub al final del 27 de octubre:
 <a id="acta-2026-11-04"></a>
 ### Miércoles, 4 de noviembre de 2026 — 19:00–20:00
 
-**Asistentes:** Adriana D. Sainz Sampedro / Berta Castillo Crespo / Daniel Blasco Labarta  
+**Asistentes:** Adriana Sainz Sampedro, Berta Castillo Crespo y Daniel Blasco Labarta 
 **Hito:** Revisión final de S2 — práctica 3 (entrega: 5 de noviembre)
 
 #### Orden del día
@@ -309,18 +309,48 @@ Situación en GitHub al final del 27 de octubre:
 3. Seguimiento de requisitos e issues completadas y pendientes.
 4. Marcaje de objetivos para la semana siguiente.
 
-#### Seguimiento y acuerdos
+#### 1. Asuntos de trámite
 
-- **Asuntos de trámite / decisiones:**
-- **Riesgos y medidas:**
-- **Requisitos completados / pendientes:**
-- **Issues completadas / pendientes / bloqueadas:**
-- **Objetivos para la semana siguiente (responsable y fecha):**
-- **Acuerdos:**
+- **Temas tratados:**
+  - Revisión final del Sprint 2 antes de la entrega del 5 de noviembre.
+  - El burndown de S2 llega a cero y se ha mejorado: 58 de 58 puntos de historia completados.
+  - La app queda compilada y desplegada (PB-48) y GitHub actualizado con criterios, capturas y tareas (PB-49).
+- **Decisiones:**
+  - Se entrega el Sprint 2 con todas sus historias cerradas.
+  - El Sprint 3 empieza el 6 de noviembre con el reparto del plan.
+
+#### 2. Riesgos
+
+| Riesgo | Probabilidad / impacto | Estado y medidas |
+| --- | --- | --- |
+| Carga del Sprint 2 concentrada en pocos días | Media / medio | Cerrado. Las historias se han terminado antes de la entrega |
+| Fallo del Quality Gate de SonarQube en la CI | Alta / medio | Cerrado. La CI del Backend está en verde desde el 27 de octubre |
+| Las políticas RLS nuevas no estén aplicadas en Supabase | Media / alto | Abierto. Ejecutar los scripts SQL en Supabase cada vez que cambien |
+
+#### 3. Requisitos e issues
+
+- **Requisitos completados en S2:** PB-16 a PB-26 y PB-48 a PB-50 (agenda, actividades, votaciones, gastos, balance, geolocalización, despliegue y documentación).
+- **Requisitos pendientes o bloqueados:** ninguno del Sprint 2.
+- **Issues completadas:** todas las del milestone S2.
+- **Bloqueos o dependencias:** ninguno.
+
+#### 4. Objetivos para la semana siguiente (Sprint 3)
+
+| Objetivo / tarea | Responsable | Fecha objetivo |
+| --- | --- | --- |
+| Mapa de actividades y ruta del día (PB-27, PB-38 y PB-43) | Daniel | 11 de noviembre |
+| Plan de transferencias mínimo (PB-28) | Adriana | 11 de noviembre |
+| Subir, abrir y previsualizar documentos (PB-30 y PB-31) | Berta | 11 de noviembre |
+
+#### Acuerdos y cierre
+
+- **Acuerdos:** se da por cerrado el Sprint 2 y se prepara el Sprint 3.
+- **Próxima reunión:** miércoles, 11 de noviembre de 2026, de 19:00 a 20:00.
 
 <a id="acta-2026-11-11"></a>
 ### Miércoles, 11 de noviembre de 2026 — 19:00–20:00
 
+**Asistentes:** Adriana Sainz Sampedro, Berta Castillo Crespo y Daniel Blasco Labarta
 **Hito:** Seguimiento de S3 — práctica 4 (entrega: 19 de noviembre)
 
 #### Orden del día
@@ -330,18 +360,49 @@ Situación en GitHub al final del 27 de octubre:
 3. Seguimiento de requisitos e issues completadas y pendientes.
 4. Marcaje de objetivos para la semana siguiente.
 
-#### Seguimiento y acuerdos
+#### 1. Asuntos de trámite
 
-- **Asuntos de trámite / decisiones:**
-- **Riesgos y medidas:**
-- **Requisitos completados / pendientes:**
-- **Issues completadas / pendientes / bloqueadas:**
-- **Objetivos para la semana siguiente (responsable y fecha):**
-- **Acuerdos:**
+- **Temas tratados:**
+  - Seguimiento del Sprint 3 (26 de 85 puntos de historia completados).
+  - Se ha añadido al sprint una historia nueva, desarchivar un viaje (PB-51).
+  - Han aparecido fallos en las pruebas de la CI del Frontend.
+- **Decisiones:**
+  - PB-51 se incorpora al Sprint 3.
+  - Los fallos de la CI se corrigen antes de seguir integrando.
+
+#### 2. Riesgos
+
+| Riesgo | Probabilidad / impacto | Estado y medidas |
+| --- | --- | --- |
+| El Sprint 3 es el de más puntos (85) y queda algo más de una semana | Media / alto | Abierto. Seguimiento del burndown y prioridad a las historias grandes (PB-29, PB-40 y PB-42) |
+| Pruebas E2E inestables en la CI, sobre todo en WebKit | Media / medio | Abierto. Arreglar las pruebas que fallan |
+| Las políticas RLS nuevas no estén aplicadas en Supabase | Media / alto | Abierto. Ejecutar los scripts SQL tras cada cambio |
+
+#### 3. Requisitos e issues
+
+- **Requisitos completados:** ver actividades en el mapa (PB-27), plan de transferencias (PB-28), subir documentos (PB-30), previsualizarlos (PB-31), mapa actualizado (PB-38) y ruta sugerida (PB-43).
+- **Requisitos pendientes:** PB-29, PB-32, PB-36, PB-40, PB-41, PB-42, PB-44, PB-45, PB-46 y PB-51.
+- **Issues completadas:** las de las historias anteriores y sus subtareas.
+- **Bloqueos o dependencias:** ninguno.
+
+#### 4. Objetivos para la semana siguiente
+
+| Objetivo / tarea | Responsable | Fecha objetivo |
+| --- | --- | --- |
+| Gestionar un gasto y abandonar un viaje (PB-29 y PB-32) | Adriana | 18 de noviembre |
+| Galería, resumen de fin de viaje y reordenar actividades (PB-42 y PB-45) | Daniel | 18 de noviembre |
+| Perfil, tareas, sellos, documentos y desarchivar (PB-36, PB-41, PB-44, PB-46 y PB-51) | Berta | 18 de noviembre |
+| Chat del grupo (PB-40) | Adriana | 19 de noviembre |
+
+#### Acuerdos y cierre
+
+- **Acuerdos:** se mantiene el objetivo del Sprint 3 con PB-51 incluida.
+- **Próxima reunión:** miércoles, 18 de noviembre de 2026, de 19:00 a 20:00.
 
 <a id="acta-2026-11-18"></a>
 ### Miércoles, 18 de noviembre de 2026 — 19:00–20:00
 
+**Asistentes:** Adriana Sainz Sampedro, Berta Castillo Crespo y Daniel Blasco Labarta 
 **Hito:** Revisión final de S3 — práctica 4 (entrega: 19 de noviembre)
 
 #### Orden del día
@@ -351,18 +412,46 @@ Situación en GitHub al final del 27 de octubre:
 3. Seguimiento de requisitos e issues completadas y pendientes.
 4. Marcaje de objetivos para la semana siguiente.
 
-#### Seguimiento y acuerdos
+#### 1. Asuntos de trámite
 
-- **Asuntos de trámite / decisiones:**
-- **Riesgos y medidas:**
-- **Requisitos completados / pendientes:**
-- **Issues completadas / pendientes / bloqueadas:**
-- **Objetivos para la semana siguiente (responsable y fecha):**
-- **Acuerdos:**
+- **Temas tratados:**
+  - Revisión final del Sprint 3 antes de la entrega (72 de 85 puntos de historia completados).
+  - Solo queda el chat del grupo (PB-40), de 13 puntos.
+  - Se han hecho mejoras fuera del plan: finalizar un viaje, archivado por usuario, tareas sin asignar y saldar un gasto.
+- **Decisiones:**
+  - El chat se termina y se cierra antes de la entrega del 19 de noviembre.
+
+#### 2. Riesgos
+
+| Riesgo | Probabilidad / impacto | Estado y medidas |
+| --- | --- | --- |
+| No terminar el chat del grupo antes de la entrega | Media / alto | Abierto. El servicio está subido; faltan cerrar la pantalla, la documentación y las pruebas |
+| Las mejoras fuera del plan quitan tiempo a las historias comprometidas | Media / medio | Abierto. Priorizar lo comprometido |
+| Pruebas E2E inestables en la CI | Media / medio | Abierto. Se han ido corrigiendo y la CI está en verde |
+
+#### 3. Requisitos e issues
+
+- **Requisitos completados:** PB-27 a PB-32, PB-36, PB-38, PB-41 a PB-46 y PB-51.
+- **Requisitos pendientes:** chat del grupo (PB-40).
+- **Issues completadas:** todas las del milestone S3 salvo las del chat.
+- **Bloqueos o dependencias:** ninguno.
+
+#### 4. Objetivos para la semana siguiente
+
+| Objetivo / tarea | Responsable | Fecha objetivo |
+| --- | --- | --- |
+| Terminar y cerrar el chat del grupo (PB-40) | Adriana | 19 de noviembre |
+| Definir las historias y capturas del Sprint 4 | Todos | 22 de noviembre |
+
+#### Acuerdos y cierre
+
+- **Acuerdos:** se entrega el Sprint 3 cuando quede cerrado el chat.
+- **Próxima reunión:** miércoles, 25 de noviembre de 2026, de 19:00 a 20:00.
 
 <a id="acta-2026-11-25"></a>
 ### Miércoles, 25 de noviembre de 2026 — 19:00–20:00
 
+**Asistentes:** Adriana Sainz Sampedro, Berta Castillo Crespo y Daniel Blasco Labarta 
 **Hito:** Seguimiento de S4 — práctica 5 (entrega: 3 de diciembre)
 
 #### Orden del día
@@ -372,18 +461,50 @@ Situación en GitHub al final del 27 de octubre:
 3. Seguimiento de requisitos e issues completadas y pendientes.
 4. Marcaje de objetivos para la semana siguiente.
 
-#### Seguimiento y acuerdos
+#### 1. Asuntos de trámite
 
-- **Asuntos de trámite / decisiones:**
-- **Riesgos y medidas:**
-- **Requisitos completados / pendientes:**
-- **Issues completadas / pendientes / bloqueadas:**
-- **Objetivos para la semana siguiente (responsable y fecha):**
-- **Acuerdos:**
+- **Temas tratados:**
+  - El Sprint 3 se entregó con sus 85 puntos completados.
+  - El 20 de noviembre se añadieron al Sprint 4 las historias nuevas (PB-53 a PB-70), entre ellas el escaneo de tickets con OCR (PB-55).
+  - Seguimiento del Sprint 4: 23 de 79 puntos de historia cerrados, con bastante trabajo ya subido pendiente de cerrar.
+  - Se han reducido las pruebas a lo esencial (PB-70).
+- **Decisiones:**
+  - Cualquier miembro puede gestionar el viaje, sin privilegios del creador (PB-62).
+  - Cerrar las issues según se comprueba cada historia.
+
+#### 2. Riesgos
+
+| Riesgo | Probabilidad / impacto | Estado y medidas |
+| --- | --- | --- |
+| El Sprint 4 ha crecido con muchas historias nuevas | Alta / alto | Abierto. Reparto entre los tres y seguimiento del burndown |
+| El OCR no lea bien fotos reales de tickets | Media / alto | Abierto. Preprocesado de la foto, aviso si no hay texto legible y pruebas con tickets reales |
+| Al reducir las pruebas baje demasiado la cobertura | Media / medio | Mitigado. Sigue por encima del 75 % exigido |
+| Las políticas RLS nuevas no estén aplicadas en Supabase | Media / alto | Abierto. Ejecutar los scripts SQL nuevos |
+
+#### 3. Requisitos e issues
+
+- **Requisitos completados:** portada del viaje (PB-53), notificaciones (PB-54), exportar la ruta (PB-58), pantalla de carga (PB-60), presupuesto restante (PB-61), permisos de los miembros (PB-62) e iconos de los sellos (PB-67).
+- **Requisitos pendientes:** PB-47, PB-55 a PB-57, PB-59, PB-63 a PB-66 y PB-68 a PB-70.
+- **Issues completadas:** las de las historias anteriores y sus subtareas.
+- **Bloqueos o dependencias:** ninguno.
+
+#### 4. Objetivos para la semana siguiente
+
+| Objetivo / tarea | Responsable | Fecha objetivo |
+| --- | --- | --- |
+| Cerrar OCR, playlist, visualización y siguiente actividad (PB-55, PB-56, PB-68 y PB-69) | Adriana | 2 de diciembre |
+| Cerrar eliminar cuenta, tareas pendientes y reabrir viaje (PB-47, PB-63 y PB-65) | Berta | 2 de diciembre |
+| Cerrar mapa, galería, compartir, Wrap y pruebas (PB-57, PB-59, PB-64, PB-66 y PB-70) | Daniel | 2 de diciembre |
+
+#### Acuerdos y cierre
+
+- **Acuerdos:** terminar y cerrar todo el Sprint 4 antes de la entrega.
+- **Próxima reunión:** miércoles, 2 de diciembre de 2026, de 19:00 a 20:00.
 
 <a id="acta-2026-12-02"></a>
 ### Miércoles, 2 de diciembre de 2026 — 19:00–20:00
 
+**Asistentes:** Adriana Sainz Sampedro, Berta Castillo Crespo y Daniel Blasco Labarta
 **Hito:** Revisión final de S4 — práctica 5 (entrega: 3 de diciembre)
 
 #### Orden del día
@@ -393,20 +514,48 @@ Situación en GitHub al final del 27 de octubre:
 3. Seguimiento de requisitos e issues completadas y pendientes.
 4. Marcaje de objetivos para la semana siguiente.
 
-#### Seguimiento y acuerdos
+#### 1. Asuntos de trámite
 
-- **Asuntos de trámite / decisiones:**
-- **Riesgos y medidas:**
-- **Requisitos completados / pendientes:**
-- **Issues completadas / pendientes / bloqueadas:**
-- **Objetivos para la semana siguiente (responsable y fecha):**
-- **Acuerdos:**
+- **Temas tratados:**
+  - Revisión final del Sprint 4 antes de la entrega del 3 de diciembre.
+  - El burndown de S4 llega a cero: 79 de 79 puntos de historia completados.
+  - La CI de Backend y Frontend está en verde.
+  - Adriana no va a estar presencialmente en la presentación
+- **Decisiones:**
+  - Se entrega el Sprint 4 con todas sus historias cerradas.
+  - Se acuerda que se conecte de forma telemática.
+
+#### 2. Riesgos
+
+| Riesgo | Probabilidad / impacto | Estado y medidas |
+| --- | --- | --- |
+| Quedar historias del Sprint 4 sin cerrar | Media / alto | Cerrado. No quedan issues abiertas |
+| Fallos que solo aparecen en un móvil real | Media / medio | Abierto. Pasar la prueba de humo en Android con la versión desplegada |
+| Scripts SQL sin aplicar en Supabase | Media / alto | Abierto. Comprobar que están todos ejecutados antes de la entrega |
+
+#### 3. Requisitos e issues
+
+- **Requisitos completados en S4:** PB-47, PB-53 a PB-70.
+- **Requisitos pendientes o bloqueados:** ninguno.
+- **Issues completadas:** todas las del milestone S4.
+- **Bloqueos o dependencias:** ninguno.
+
+#### 4. Objetivos para la semana siguiente
+
+| Objetivo / tarea | Responsable | Fecha objetivo |
+| --- | --- | --- |
+| Preparar la presentación| Todos | 9 de diciembre |
+
+#### Acuerdos y cierre
+
+- **Acuerdos:** se da por terminado el desarrollo del Sprint 4. Se divide la presentación y se preparan las diapositivas.
+- **Próxima reunión:** miércoles, 9 de diciembre de 2026, de 19:00 a 20:00.
 
 <a id="acta-2026-12-09"></a>
 ### Miércoles, 9 de diciembre de 2026 — 19:00–20:00
 
-**Asistentes:** Adriana D. Sainz Sampedro / Berta Castillo Crespo / Daniel Blasco Labarta  
-**Hito:** Cierre y retrospectiva de S4 — práctica 5
+**Asistentes:** Adriana Sainz Sampedro, Berta Castillo Crespo y Daniel Blasco Labarta
+**Hito:** Cierre y retrospectiva de S4, presentación
 
 #### Orden del día
 
@@ -414,13 +563,45 @@ Situación en GitHub al final del 27 de octubre:
 2. Monitorización de riesgos.
 3. Seguimiento de requisitos e issues completadas y pendientes.
 4. Marcaje de objetivos para la semana siguiente y retrospectiva de S4.
+5. Presentación.
 
-#### Seguimiento y acuerdos
+#### 1. Asuntos de trámite
 
-- **Asuntos de trámite / decisiones:**
-- **Riesgos abiertos y medidas:**
-- **Requisitos completados / pendientes:**
-- **Issues completadas / pendientes / bloqueadas:**
-- **Retrospectiva de S4 (logros y mejoras):**
-- **Objetivos siguientes (responsable y fecha):**
-- **Acuerdos:**
+- **Temas tratados:**
+  - Cierre del Sprint 4, entregado el 3 de diciembre.
+  - Retrospectiva del sprint y repaso del proyecto.
+- **Decisiones:**
+  - Se da por cerrado el Sprint 4.
+
+#### 2. Riesgos
+
+| Riesgo | Probabilidad / impacto | Estado y medidas |
+| --- | --- | --- |
+| Issues cerradas sin comentario de cierre | Media / medio | Abierto. Completar los comentarios con la plantilla de cierre |
+| Fallos que solo aparecen en un móvil real | Media / medio | Abierto. Repetir la prueba de humo antes de enseñar la app |
+
+#### 3. Requisitos e issues
+
+- **Requisitos completados:** todos los de los sprints S1 a S4.
+- **Requisitos pendientes o bloqueados:** ninguno.
+- **Issues completadas:** todas; no queda ninguna abierta.
+- **Bloqueos o dependencias:** ninguno.
+
+#### 4. Retrospectiva de S4 y objetivos siguientes
+
+- **Qué ha ido bien:** se completaron los 79 puntos pese a las historias añadidas al empezar el sprint, la CI terminó en verde y las pruebas quedaron reducidas a lo esencial con la cobertura por encima del 75 %.
+- **Qué mejorar:** cerrar las issues a medida que se termina cada historia y no juntas al final, escribir siempre el comentario de cierre y repartir el trabajo a lo largo del sprint.
+
+| Objetivo / tarea | Responsable | Fecha objetivo |
+| --- | --- | --- |
+| Completar los comentarios de las issues cerradas | Todos | 16 de diciembre |
+
+
+#### 5. Presentación
+Se hace una prueba de sonido, se enesaya la presentación en al aula que se hará y se comprueba que la comunicación telemática sea fluida.
+
+
+#### Acuerdos y cierre
+
+- **Acuerdos:** se cierra el Sprint 4 y el equipo se centra en la documentación y la presentación.
+
