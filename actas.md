@@ -15,6 +15,7 @@
 | [4 de noviembre de 2026](#acta-2026-11-04) | Revisión final de S2 (entrega el 5 de noviembre) |
 | [11 de noviembre de 2026](#acta-2026-11-11) | Seguimiento de S3 (práctica 4, entrega el 19 de noviembre) |
 | [18 de noviembre de 2026](#acta-2026-11-18) | Revisión final de S3 (entrega el 19 de noviembre) |
+| [19 de noviembre de 2026](#acta-2026-11-19) | Cierre de S3 y planificación de S4 |
 | [25 de noviembre de 2026](#acta-2026-11-25) | Seguimiento de S4 (práctica 5, entrega el 3 de diciembre) |
 | [2 de diciembre de 2026](#acta-2026-12-02) | Revisión final de S4 (entrega el 3 de diciembre) |
 | [9 de diciembre de 2026](#acta-2026-12-09) | Cierre y retrospectiva de S4 |
@@ -86,9 +87,9 @@ Copiar esta sección para añadir reuniones posteriores al calendario. En cada r
 #### 1. Asuntos de trámite
 
 - **Temas tratados:**
-  - Arranque del Sprint 1 (del 5 al 21 de octubre). Objetivo del sprint: prototipo refinado, entorno listo y acceso a la app con gestión básica de viajes.
+  - Arranque del Sprint 1 (del 5 al 22 de octubre). Objetivo del sprint: prototipo refinado, entorno listo y acceso a la app con gestión básica de viajes.
   - Se recuerdan las herramientas del proyecto: PWA en React + TypeScript, Supabase (base de datos, autenticación y RLS), backend en Express con Socket.io, GitHub (repositorios Backend, Frontend y Gestion, e issues para el seguimiento), integración continua con GitHub Actions y SonarQube, pruebas con Cucumber y Playwright, y Figma Make para el prototipo.
-  - Adriana avisa de que estará fuera una semana durante el sprint y de que tiene otros compromisos académicos y de trabajo, por lo que no podrá entregar sus tareas hasta el día 22, se le deja mayoritariamente frontend paraque no haya dependencias.
+  - Adriana avisa de que estará fuera una semana durante el sprint y de que tiene otros compromisos académicos y de trabajo, por lo que no podrá entregar sus tareas hasta el día 22, se le deja mayoritariamente frontend para que no haya dependencias.
 - **Decisiones:**
   - Se planifican menos horas para Adriana que para el resto del equipo y sus tareas se concentran al final del sprint.
 
@@ -151,7 +152,7 @@ Copiar esta sección para añadir reuniones posteriores al calendario. En cada r
 | Retraso en las entregas de Adriana | Alta / medio | Se materializa, pero se mitiga: Adriana sube su trabajo y cierra sus issues la noche del 21 de octubre, dentro del plazo de entrega |
 | Las políticas de seguridad (RLS) nuevas no estén aplicadas en Supabase | Media / alto | Abierto. Hay que ejecutar el script de políticas en Supabase tras subir el código |
 | Poco margen antes de la entrega del 22 de octubre | Media / alto | Abierto. Adriana asegura que llega a tiempo; se revisará todo la mañana del 22 |
-| Carga del Sprint 2 concentrada en pocos días | Media / medio | Abierto. Se hará seguimiento en la reunión del 28 de octubre |
+| Carga del Sprint 2 concentrada en pocos días | Media / medio | Abierto. Se hará seguimiento en la reunión del 27 de octubre |
 
 #### 3. Requisitos e issues
 
@@ -217,15 +218,17 @@ Copiar esta sección para añadir reuniones posteriores al calendario. En cada r
 
 #### 3. Requisitos e issues
 
-- **Requisitos completados en S1:** PB-01 a PB-13 (acceso a la app y gestión básica de viajes), detallados en el acta del 21 de octubre.
-- **Requisitos pendientes o bloqueados:** ninguno del Sprint 1.
-- **Issues completadas:** todas las del milestone S1.
+- **Requisitos completados en S1:** PB-01 a PB-14.
+- **Requisitos pendientes o bloqueados:** PB-15, que no se podía comprobar sin la aplicación desplegada.
+- **Issues completadas:** todas las del milestone S1 salvo las de PB-15.
 - **Bloqueos o dependencias:** ninguno.
 
 #### 4. Retrospectiva de S1 y objetivos de S2
 
 - **Qué ha ido bien:** La gestión de Github, la comunicación y mitigación de riesgos.
 - **Qué mejorar:** subir el trabajo a GitHub y cerrar las issues a medida que se termina cada tarea, y no al final del sprint. Arreglar los fallos de SonarQube de la CI
+- **Qué mejorar:** estimar mejor las horas, porque se han sobreestimado, y evitar los «mini waterfalls» dentro de cada PBI.
+- **Grooming:** se añaden PB-48, PB-49 y PB-50.
 
 | Objetivo / tarea | Responsable | Fecha objetivo (max) |
 | --- | --- | --- |
@@ -307,7 +310,7 @@ Situación en GitHub al final del 27 de octubre:
 1. Asuntos de trámite.
 2. Monitorización de riesgos.
 3. Seguimiento de requisitos e issues completadas y pendientes.
-4. Marcaje de objetivos para la semana siguiente.
+4. Retrospectiva de S2 y objetivos de S3.
 
 #### 1. Asuntos de trámite
 
@@ -334,7 +337,12 @@ Situación en GitHub al final del 27 de octubre:
 - **Issues completadas:** todas las del milestone S2.
 - **Bloqueos o dependencias:** ninguno.
 
-#### 4. Objetivos para la semana siguiente (Sprint 3)
+#### 4. Retrospectiva de S2 y objetivos de S3
+
+- **Qué ha ido bien:** se han cumplido las mejoras de la retrospectiva anterior: el trabajo se sube y se cierra por tareas, el Quality Gate está en verde desde el 27 de octubre y las estimaciones se han acercado mucho a la realidad.
+- **Qué mejorar:** automatizar los criterios de PB-15, PB-19, PB-20 y PB-21 y cambiar el icono del camión.
+- **Decisiones:** adelantar al Sprint 3 el chat, las tareas, la galería con resumen, los sellos, la ruta sugerida y reordenar actividades; llevar al Sprint 4 el OCR y las notificaciones.
+- **Grooming:** se reordena y reestima la pila (detalle en el apartado 4.1.1 del informe).
 
 | Objetivo / tarea | Responsable | Fecha objetivo |
 | --- | --- | --- |
@@ -446,6 +454,58 @@ Situación en GitHub al final del 27 de octubre:
 #### Acuerdos y cierre
 
 - **Acuerdos:** se entrega el Sprint 3 cuando quede cerrado el chat.
+- **Próxima reunión:** jueves, 19 de noviembre de 2026, de 17:00 a 19:00.
+
+<a id="acta-2026-11-19"></a>
+### Jueves, 19 de noviembre de 2026 — 17:00-19:00
+
+**Asistentes:** Adriana Sainz Sampedro, Berta Castillo Crespo y Daniel Blasco Labarta
+**Hito:** Cierre de S3 — práctica 4 (entrega: 19 de noviembre) y planificación de S4
+
+#### Orden del día
+
+1. Asuntos de trámite.
+2. Monitorización de riesgos.
+3. Seguimiento de requisitos e issues completadas y pendientes.
+4. Retrospectiva de S3 y objetivos de S4.
+
+#### 1. Asuntos de trámite
+
+- **Temas tratados:**
+  - Cierre del Sprint 3, con 85 de 85 puntos de historia completados.
+  - Planificación del Sprint 4: se empieza el grooming de la pila.
+- **Decisiones:**
+  - Las historias nuevas del Sprint 4 se terminan de añadir el 20 de noviembre.
+
+#### 2. Riesgos
+
+| Riesgo | Probabilidad / impacto | Estado y medidas |
+| --- | --- | --- |
+| No terminar el chat del grupo antes de la entrega | Media / alto | Cerrado. El chat (PB-40) queda terminado y cerrado |
+| Las mejoras fuera del plan quitan tiempo a las historias comprometidas | Media / medio | Abierto. Limitar las mejoras fuera del plan en el Sprint 4 |
+| Pruebas E2E inestables en la CI | Media / medio | Abierto. Estabilizarlas en el Sprint 4 |
+
+#### 3. Requisitos e issues
+
+- **Requisitos completados en S3:** PB-27 a PB-32, PB-36, PB-38, PB-40 a PB-46 y PB-51.
+- **Requisitos pendientes o bloqueados:** ninguno del Sprint 3.
+- **Issues completadas:** todas las del milestone S3.
+- **Bloqueos o dependencias:** ninguno.
+
+#### 4. Retrospectiva de S3 y objetivos de S4
+
+- **Qué ha ido bien:** se ha completado el compromiso más grande hasta la fecha (85 de 85 puntos), el trabajo ha avanzado de forma continua y el Quality Gate se ha mantenido en verde.
+- **Qué mejorar:** cerrar la historia de mayor tamaño antes del último día, estabilizar las pruebas E2E y limitar las mejoras fuera del plan.
+- **Acciones para S4:** definir las historias y las capturas antes de empezar y repartirlas entre las tres personas.
+
+| Objetivo / tarea | Responsable | Fecha objetivo |
+| --- | --- | --- |
+| Añadir las historias nuevas del Sprint 4 | Todos | 20 de noviembre |
+| Definir las capturas del Sprint 4 y repartir las historias | Todos | 22 de noviembre |
+
+#### Acuerdos y cierre
+
+- **Acuerdos:** se da por cerrado el Sprint 3 y se prepara el Sprint 4.
 - **Próxima reunión:** miércoles, 25 de noviembre de 2026, de 19:00 a 20:00.
 
 <a id="acta-2026-11-25"></a>
@@ -465,7 +525,7 @@ Situación en GitHub al final del 27 de octubre:
 
 - **Temas tratados:**
   - El Sprint 3 se entregó con sus 85 puntos completados.
-  - El 20 de noviembre se añadieron al Sprint 4 las historias nuevas (PB-53 a PB-70), entre ellas el escaneo de tickets con OCR (PB-55).
+  - El 20 de noviembre se añadieron al Sprint 4 las historias nuevas (PB-57 a PB-70). El sprint incluye además el escaneo de tickets con OCR (PB-55), anotado anteriormente.
   - Seguimiento del Sprint 4: 23 de 79 puntos de historia cerrados, con bastante trabajo ya subido pendiente de cerrar.
   - Se han reducido las pruebas a lo esencial (PB-70).
 - **Decisiones:**
@@ -513,6 +573,7 @@ Situación en GitHub al final del 27 de octubre:
 2. Monitorización de riesgos.
 3. Seguimiento de requisitos e issues completadas y pendientes.
 4. Marcaje de objetivos para la semana siguiente.
+5. Presentación.
 
 #### 1. Asuntos de trámite
 
@@ -544,7 +605,10 @@ Situación en GitHub al final del 27 de octubre:
 
 | Objetivo / tarea | Responsable | Fecha objetivo |
 | --- | --- | --- |
-| Preparar la presentación| Todos | 9 de diciembre |
+| Preparar la presentación | Todos | 4 de diciembre |
+
+#### 5. Presentación
+Se hace una prueba de sonido, se ensaya la presentación en el aula en la que se hará y se comprueba que la comunicación telemática sea fluida.
 
 #### Acuerdos y cierre
 
@@ -555,7 +619,7 @@ Situación en GitHub al final del 27 de octubre:
 ### Miércoles, 9 de diciembre de 2026 — 19:00–20:00
 
 **Asistentes:** Adriana Sainz Sampedro, Berta Castillo Crespo y Daniel Blasco Labarta
-**Hito:** Cierre y retrospectiva de S4, presentación
+**Hito:** Cierre y retrospectiva de S4
 
 #### Orden del día
 
@@ -563,7 +627,6 @@ Situación en GitHub al final del 27 de octubre:
 2. Monitorización de riesgos.
 3. Seguimiento de requisitos e issues completadas y pendientes.
 4. Marcaje de objetivos para la semana siguiente y retrospectiva de S4.
-5. Presentación.
 
 #### 1. Asuntos de trámite
 
@@ -578,7 +641,7 @@ Situación en GitHub al final del 27 de octubre:
 | Riesgo | Probabilidad / impacto | Estado y medidas |
 | --- | --- | --- |
 | Issues cerradas sin comentario de cierre | Media / medio | Abierto. Completar los comentarios con la plantilla de cierre |
-| Fallos que solo aparecen en un móvil real | Media / medio | Abierto. Repetir la prueba de humo antes de enseñar la app |
+| Fallos que solo aparecen en un móvil real | Media / medio | Abierto. Repetir la prueba de humo |
 
 #### 3. Requisitos e issues
 
@@ -597,11 +660,6 @@ Situación en GitHub al final del 27 de octubre:
 | Completar los comentarios de las issues cerradas | Todos | 16 de diciembre |
 
 
-#### 5. Presentación
-Se hace una prueba de sonido, se enesaya la presentación en al aula que se hará y se comprueba que la comunicación telemática sea fluida.
-
-
 #### Acuerdos y cierre
 
-- **Acuerdos:** se cierra el Sprint 4 y el equipo se centra en la documentación y la presentación.
-
+- **Acuerdos:** se cierra el Sprint 4 y el equipo se centra en la documentación.
